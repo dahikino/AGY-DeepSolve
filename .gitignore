@@ -1,0 +1,23 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# Local AI agent working & configuration files (never tracked in Git)
+.agents
+.agent
+_agents
+_agent
+.claude
+.codex
+.cursor
+.gemini
+.windsurf
+.opencode
+.mcp.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.ergo-qa
+qa-output
